@@ -1,1 +1,0 @@
-# fariedky.github.io
